@@ -1,9 +1,19 @@
-import { Component } from '@angular/core';
+
+import { Component, input } from '@angular/core';
 
 @Component({
-  imports: [],
   selector: 'app-destacado',
-  styleUrl: './destacado.css',
+  standalone: true,
+  imports: [],
   templateUrl: './destacado.html',
+  styleUrl: './destacado.css'
 })
-export class Destacado {}
+export class Destacado {
+
+  titulo = input.required<string>();
+  descripcion = input.required<string>();
+  imagen = input.required<string>();
+  url = input.required<string>();
+
+}
+
