@@ -9,16 +9,16 @@
   >
 
   <!-- Nombre y usuario -->
-  <h1 class="mt-5 text-2xl font-bold text-neutral-900">
+  <h1 class="mt-5 text-2xl font-bold text-neutral-900 dark:text-white">
     {{ nombre }}
   </h1>
 
-  <p class="mt-1 text-sm text-neutral-500">
+  <p class="mt-1 text-sm text-neutral-500 dark:text-white">
     {{ usuario }}
   </p>
 
   <!-- Biografía -->
-  <p class="mt-4 max-w-xs text-sm leading-relaxed text-neutral-600">
+  <p class="mt-4 max-w-xs text-sm leading-relaxed text-neutral-600 dark:text-neutral-400 dark:text-white">
     {{ biografia }}
   </p>
 
@@ -29,7 +29,7 @@
       target="_blank"
       rel="noopener noreferrer"
       [attr.aria-label]="red.nombre"
-      class="w-11 h-11 flex items-center justify-center rounded-full bg-white border border-neutral-200 text-neutral-700 font-bold shadow-sm hover:-translate-y-1 hover:shadow-md transition"
+      class="flex items-center justify-center gap-3 w-full rounded-xl bg-white dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-700 px-5 py-4 font-semibold text-neutral-800 dark:text-white shadow-sm transition hover:-translate-y-1 hover:shadow-md"
     >
       {{ red.icono }}
     </a>

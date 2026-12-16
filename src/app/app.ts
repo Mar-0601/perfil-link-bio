@@ -11,11 +11,16 @@ import { Destacado } from './components/destacado/destacado';
   styleUrl: './app.css'
 })
 export class App {
-  temaOscuro = signal(false);
+  temaOscuro = signal(localStorage.getItem('tema') === 'oscuro');
 
-  cambiarTema() {
-    this.temaOscuro.update(valor => !valor);
-  }
+cambiarTema() {
+  this.temaOscuro.update(valor => !valor);
+
+  localStorage.setItem(
+    'tema',
+    this.temaOscuro() ? 'oscuro' : 'claro'
+  );
+}
 
   proyecto = {
     titulo: 'RIOT FEST 2027',
