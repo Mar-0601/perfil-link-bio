@@ -1,59 +1,85 @@
-# PerfilLinkBio
+# Perfil Link in Bio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.1.
+Aplicación web desarrollada con **Angular y Tailwind CSS** que presenta un perfil personal al estilo «Link in Bio». Permite mostrar información personal, enlaces a diferentes plataformas y un proyecto destacado desde una interfaz sencilla, moderna y adaptable.
 
-## Development server
+## Características
 
-To start a local development server, run:
+- Perfil personal con fotografía, nombre, usuario y biografía.
+- Lista de seis enlaces generados dinámicamente.
+- Iconos de redes sociales.
+- Tarjeta de presentación de un proyecto destacado.
+- Alternancia entre modo claro y modo oscuro.
+- Preferencia de tema guardada en `localStorage`.
+- Diseño responsive y centrado, adaptado a móviles, tablets y ordenadores.
 
-```bash
-ng serve
-```
+## Tecnologías utilizadas
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- **Angular:** desarrollo de la aplicación mediante componentes standalone.
+- **TypeScript:** lógica y gestión de datos.
+- **Tailwind CSS:** estilos y diseño responsive.
+- **HTML5:** estructura de la interfaz.
+- **localStorage:** almacenamiento de la preferencia del tema.
+- **Git y GitHub:** control de versiones y alojamiento del código.
 
-## Code scaffolding
+## Estructura de componentes
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+La aplicación está organizada en los siguientes componentes:
 
-```bash
-ng generate component component-name
-```
+| Componente | Función |
+|---|---|
+| `Perfil` | Muestra la información personal y las redes sociales. |
+| `ListaEnlaces` | Genera dinámicamente la lista de enlaces. |
+| `BotonEnlace` | Representa cada botón de enlace. |
+| `Destacado` | Muestra la tarjeta del último proyecto. |
+| `App` | Componente principal que integra la aplicación y gestiona el tema. |
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Se utilizan las directivas de control de flujo `@for` y los inputs `input()` de Angular para reutilizar componentes y transmitir información entre ellos.
 
-```bash
-ng generate --help
-```
+## Instalación y ejecución
 
-## Building
+1. Clonar el repositorio:
 
-To build the project run:
+   ```bash
+   git clone URL_DEL_REPOSITORIO
+   ```
 
-```bash
-ng build
-```
+2. Entrar en la carpeta del proyecto:
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+   ```bash
+   cd perfil-link-bio
+   ```
 
-## Running unit tests
+3. Instalar las dependencias:
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+   ```bash
+   npm install
+   ```
 
-```bash
-ng test
-```
+4. Iniciar el servidor de desarrollo:
 
-## Running end-to-end tests
+   ```bash
+   ng serve
+   ```
 
-For end-to-end (e2e) testing, run:
+5. Abrir en el navegador:
 
-```bash
-ng e2e
-```
+   ```text
+   http://localhost:4200/
+   ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Capturas de pantalla
 
-## Additional Resources
+Añadir aquí capturas de la aplicación en sus diferentes versiones:
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Vista en ordenador.
+- Vista en tablet.
+- Vista en móvil.
+- Modo oscuro.
+
+## Autora
+
+Proyecto realizado como actividad práctica del ciclo formativo de **Desarrollo de Aplicaciones Web (DAW)**.
+
+---
+
+**Proyecto educativo – Angular + Tailwind CSS**
