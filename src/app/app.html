@@ -1,27 +1,29 @@
-<div class="min-h-screen bg-neutral-100 py-10">
+<div
+  class="min-h-screen py-10 transition-colors duration-300"
+  [class.dark]="temaOscuro()"
+  [class.bg-neutral-100]="!temaOscuro()"
+  [class.bg-neutral-950]="temaOscuro()"
+>
+  <div class="max-w-md mx-auto px-2">
 
-  <app-perfil />
+    <div class="flex justify-end px-6 mb-4">
+      <button
+        (click)="cambiarTema()"
+        class="rounded-full px-4 py-2 bg-white dark:bg-neutral-800 text-neutral-800 dark:text-white border border-neutral-200 dark:border-neutral-700 shadow-sm"
+      >
+        {{ temaOscuro() ? '☀️ Modo claro' : '🌙 Modo oscuro' }}
+      </button>
+    </div>
 
-  <app-lista-enlaces />
+    <app-perfil />
+    <app-lista-enlaces />
 
-  <app-destacado
-    [titulo]="proyecto.titulo"
-    [descripcion]="proyecto.descripcion"
-    [imagen]="proyecto.imagen"
-    [url]="proyecto.url"
-  />
+    <app-destacado
+      [titulo]="proyecto.titulo"
+      [descripcion]="proyecto.descripcion"
+      [imagen]="proyecto.imagen"
+      [url]="proyecto.url"
+    />
 
-</div><div class="min-h-screen bg-neutral-100 py-10">
-
-  <app-perfil />
-
-  <app-lista-enlaces />
-
-  <app-destacado
-    [titulo]="proyecto.titulo"
-    [descripcion]="proyecto.descripcion"
-    [imagen]="proyecto.imagen"
-    [url]="proyecto.url"
-  />
-
+  </div>
 </div>

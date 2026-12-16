@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { Perfil } from './components/perfil/perfil';
 import { ListaEnlaces } from './components/lista-enlaces/lista-enlaces';
 import { Destacado } from './components/destacado/destacado';
@@ -10,8 +10,12 @@ import { Destacado } from './components/destacado/destacado';
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
-
 export class App {
+  temaOscuro = signal(false);
+
+  cambiarTema() {
+    this.temaOscuro.update(valor => !valor);
+  }
 
   proyecto = {
     titulo: 'RIOT FEST 2027',
@@ -19,5 +23,4 @@ export class App {
     imagen: 'https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=1000',
     url: 'https://github.com/Mar-0601/festival-punk'
   };
-
 }
