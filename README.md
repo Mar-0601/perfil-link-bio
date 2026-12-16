@@ -40,7 +40,7 @@ Se utilizan las directivas de control de flujo `@for` y los inputs `input()` de 
 1. Clonar el repositorio:
 
    ```bash
-   git clone URL_DEL_REPOSITORIO
+   git clone https://github.com/Mar-0601/perfil-link-bio.git
    ```
 
 2. Entrar en la carpeta del proyecto:
